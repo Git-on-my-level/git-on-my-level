@@ -1,5 +1,7 @@
 ## Hello world 👋
 
+[![Top Committer](https://api.star-history.com/badge?user=Git-on-my-level&year=2026)](https://www.star-history.com/git-on-my-level)
+
 Aspiring [space brain](https://en.wikipedia.org/wiki/Matrioshka_brain) @ [omi.me](https://www.omi.me)
 
 Objective function @ [scalingforever.com](https://www.scalingforever.com/)
