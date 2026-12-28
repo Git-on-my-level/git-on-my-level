@@ -14,7 +14,7 @@ Advisor @ [Stably](https://stably.io/) & [dTRINITY](https://www.dtrinity.org/)
 - [On LinkedIn](https://www.linkedin.com/in/dazhengzhang)
 
 ### Need to reach out? Tag me 🐦
-- [X/Twitter](https://twitter.com/dazhengzhang)
+- [X/Twitter](https://twitter.com/david_zhang_sf)
 
 ### Want to level up your engineering team?
 - [Consulting practice](https://www.scalingforever.com/consulting)
