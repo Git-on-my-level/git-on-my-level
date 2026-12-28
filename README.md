@@ -9,7 +9,7 @@ Objective function @ [scalingforever.com](https://www.scalingforever.com/)
 Advisor @ [Stably](https://stably.io/) & [dTRINITY](https://www.dtrinity.org/)
 
 ### Read some of my thoughts 🧠
-- [On X](https://x.com/dazhengzhang/articles)
+- [On X](https://x.com/david_zhang_sf/articles)
 - [On Substack](https://substack.com/@scalingforever)
 - [On LinkedIn](https://www.linkedin.com/in/dazhengzhang)
 
